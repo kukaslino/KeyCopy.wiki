@@ -30,7 +30,7 @@
 
 ---
 
-### Casos de Uso
+## Casos de Uso
 
 1. **Gravar Cartão NFC**
    - **Descrição:** Permite copiar os dados de um cartão NFC e armazená-los no módulo de cartão SD.
@@ -56,7 +56,7 @@
 
 ---
 
-### Interações no Diagrama
+## Interações no Diagrama
 
 1. **Usuário ↔ Sistema**
    - O usuário interage diretamente com o sistema para iniciar solicitações como gravar, emular ou formatar cartões NFC.
