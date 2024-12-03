@@ -14,7 +14,7 @@
 
 ![image](https://github.com/user-attachments/assets/88018647-856d-40c6-89c8-b39a36cfedc2)
 
-## Atores:
+## Atores
 
 1. **Usuário**
    * O indivíduo que interage com o sistema para realizar ações como gravar, emular ou formatar cartões NFC.
