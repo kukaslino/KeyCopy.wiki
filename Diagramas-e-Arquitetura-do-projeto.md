@@ -72,4 +72,21 @@
 
 Este diagrama e sua descrição detalham como os atores e dispositivos interagem para realizar os principais casos de uso do sistema.
 
+## Requisitos
+
+### Requisitos Funcionais (RF):
+* Leitura de Cartão NFC: O sistema deve ser capaz de ler os dados de um cartão de acesso via tecnologia NFC.
+* Cópia de Chave de Acesso: Deve permitir a cópia da chave de acesso contida no cartão lido para armazenamento no sistema.
+* Armazenamento Seguro: Os dados das chaves de acesso copiadas devem ser armazenados de forma segura e criptografada para evitar acesso não autorizado.
+* Autenticação de Acesso: Deve ser implementado um mecanismo de autenticação para garantir que apenas usuários autorizados possam utilizar o sistema para copiar chaves de acesso.
+* Compatibilidade: O sistema deve ser compatível com uma ampla gama de cartões de acesso que utilizam a tecnologia NFC.
+* Interface de Usuário Intuitiva: Deve possuir uma interface de usuário intuitiva e amigável para facilitar o processo de leitura e cópia de chaves de acesso.
+
+### Requisitos Não-Funcionais (RNF):
+* Desempenho: Deve apresentar desempenho rápido e eficiente na leitura e cópia de chaves de acesso.
+* Confiabilidade: O sistema deve ser confiável e estar disponível sempre que necessário, minimizando o tempo de inatividade.
+* Usabilidade: A interface de usuário deve ser projetada de forma a facilitar o uso por parte dos operadores, com recursos de feedback e orientação adequados.
+* Normas e Regulamentações: O sistema deve estar em conformidade com as normas e regulamentações relevantes de segurança e privacidade de dados.
+
+
 
