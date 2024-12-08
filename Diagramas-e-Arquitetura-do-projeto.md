@@ -56,7 +56,7 @@
 
 ---
 
-## Interações no Diagrama
+### Interações no Diagrama
 
 1. **Usuário ↔ Sistema**
    - O usuário interage diretamente com o sistema para iniciar solicitações como gravar, emular ou formatar cartões NFC.
