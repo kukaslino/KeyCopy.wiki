@@ -12,7 +12,7 @@
 
 # Casos de Uso
 
-![image](https://github.com/user-attachments/assets/88018647-856d-40c6-89c8-b39a36cfedc2)
+![image](https://github.com/user-attachments/assets/4c313eaf-070a-4935-9c34-20f07e616c19)
 
 ## Atores
 
